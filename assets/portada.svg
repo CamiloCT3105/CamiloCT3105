@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Juan Camilo Cañas Toro, desarrollador de software. Interfaz, API y base de datos.">
+  <rect width="1200" height="320" rx="12" fill="#17492a"/>
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <text x="64" y="128" font-size="56" font-weight="700" fill="#ffffff">Juan Camilo</text>
+    <text x="64" y="192" font-size="56" font-weight="700" fill="#ffffff">Cañas Toro</text>
+    <text x="64" y="246" font-size="25" fill="#bfdcc8">Desarrollador de software · Medellín, Colombia</text>
+    <g fill="#f1f8f3">
+      <rect x="770" y="46" width="366" height="60" rx="6"/>
+      <rect x="770" y="130" width="366" height="60" rx="6"/>
+      <rect x="770" y="214" width="366" height="60" rx="6"/>
+    </g>
+    <g stroke="#7ccb93" stroke-width="4">
+      <path d="M953 106v24M953 190v24"/>
+    </g>
+    <g font-size="21" fill="#14211a">
+      <text x="792" y="83" font-weight="700">Interfaz</text>
+      <text x="1114" y="83" text-anchor="end">React, TypeScript</text>
+      <text x="792" y="167" font-weight="700">API</text>
+      <text x="1114" y="167" text-anchor="end">Node.js, Express</text>
+      <text x="792" y="251" font-weight="700">Datos</text>
+      <text x="1114" y="251" text-anchor="end">SQL, MongoDB</text>
+    </g>
+  </g>
+</svg>

@@ -1,116 +1,89 @@
-<!-- Perfil GitHub: CamiloCT3105 -->
+<a href="https://camiloct3105.github.io"><img src="./assets/portada.svg" alt="Juan Camilo Cañas Toro, desarrollador de software en Medellín, Colombia" width="100%"></a>
 
-<div align="center">
-  <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="180px">
+<p align="center">
+  <a href="https://camiloct3105.github.io"><img src="https://img.shields.io/badge/Portafolio-1f6b38?style=for-the-badge" alt="Portafolio"></a>
+  <a href="https://camiloct3105.github.io/cv.html"><img src="https://img.shields.io/badge/Hoja_de_vida-1f6b38?style=for-the-badge" alt="Hoja de vida"></a>
+  <a href="mailto:canastorocamilo14@gmail.com"><img src="https://img.shields.io/badge/Correo-1f6b38?style=for-the-badge" alt="Correo"></a>
+</p>
 
-  <h1>👋 ¡Hola! Soy Juan Camilo Cañas Toro</h1>
-  <h3>🚀 Backend Developer | Full Stack | Colombia</h3>
+Construyo sistemas de gestión completos: hablo con quienes los van a usar, diseño la base de datos, desarrollo la API y la interfaz, y doy soporte cuando ya están en producción. Trabajo principalmente con **React, Node.js y TypeScript**.
 
-  <!-- Redes Sociales -->
+## Mi proyecto más grande
 
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-  <a href="https://github.com/CamiloCT3105">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-  <a href="mailto:canastorocamilo14@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white">
-  </a>
+### Sistema administrativo para clínica odontológica
 
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%">
-</div>
+Plataforma web que centraliza la operación diaria de una clínica. Fui el desarrollador principal, a cargo de la base de datos, el servidor y la definición de requisitos con los responsables.
 
----
+- **Pacientes:** registro e historial clínico
+- **Agenda:** agenda médica y citas
+- **Facturación:** facturación electrónica
+- **Reportes:** producción e ingresos
+- **Equipo:** doctores, recepción y call center
 
-## 🧠 Sobre mí
+**Tecnologías:** React, Redux, Node.js, Express, Firebird SQL y procedimientos almacenados.
 
-💻 Desarrollador de software con experiencia en backend y desarrollo full stack.
-⚡ Enfocado en crear APIs eficientes, escalables y bien estructuradas.
-📈 Apasionado por la optimización de rendimiento y buenas prácticas.
+*Es un sistema privado de la empresa donde trabajé, por eso no hay código público. Puedo explicar en una entrevista cómo lo construí.*
 
-🔹 Experiencia con grandes volúmenes de datos (40k+ registros)
-🔹 Arquitectura por capas y principios SOLID
-🔹 Desarrollo de sistemas clínicos y administrativos
+## Proyectos con código
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://nexusmarket-frontend.vercel.app"><img src="./assets/nexusmarket.jpg" alt="Catálogo de NexusMarket"></a>
+      <h3>NexusMarket</h3>
+      <p>Marketplace con cinco roles y el ciclo completo de compra. Más de 400 comprobaciones de punta a punta en integración continua.</p>
+      <p><b>TypeScript, React, Express, PostgreSQL, MongoDB</b></p>
+      <p><a href="https://nexusmarket-frontend.vercel.app">Demo</a> · <a href="https://github.com/CamiloCT3105/nexusmarket-backend">API</a> · <a href="https://github.com/CamiloCT3105/nexusmarket-frontend">Frontend</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://finanzas-app-web.onrender.com"><img src="./assets/finanzas.jpg" alt="Tres pantallas de Finanzas App"></a>
+      <h3>Finanzas App</h3>
+      <p>Finanzas personales para Android, iOS y web, con metas, retos y panel de administración. Proyecto en equipo de dos.</p>
+      <p><b>TypeScript, React Native, Express, PostgreSQL</b></p>
+      <p><a href="https://finanzas-app-web.onrender.com">Demo</a> · <a href="https://github.com/CamiloCT3105/finanzas-app">Código</a></p>
+    </td>
+  </tr>
+</table>
 
-## 🔥 Stack Tecnológico
+*Las demos usan planes gratuitos: la primera carga puede tardar alrededor de un minuto. Las capturas muestran datos de demostración.*
 
-### 🖥️ Backend
+| Más repositorios | Qué es | Tecnologías |
+|---|---|---|
+| [Franquicias API](https://github.com/CamiloCT3105/franquicias-api) | API REST por capas para franquicias, sucursales y productos | Java, Spring Boot, MySQL, Docker |
+| [Leads API](https://github.com/CamiloCT3105/leads-api) | Prueba técnica: filtros, estadísticas y un resumen simulado, preparada para conectar un modelo de IA | Node.js, Express, MongoDB, Swagger |
+| [Gestión de asistentes IA](https://github.com/CamiloCT3105/ai-assistants) | Prueba técnica: CRUD, formulario por pasos y chat simulado | Next.js, TypeScript, Zustand |
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=node.js\&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square\&logo=dotnet\&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/SpringBoot-6DB33F?style=flat-square\&logo=springboot\&logoColor=white)
+## Experiencia
 
-### 🎨 Frontend
+**Desarrollador de Software Junior** · Logistic Negotium S.A.S. / Clasis Salus S.A.S.<br>
+Septiembre 2023 – junio 2025
 
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square\&logo=react\&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)
+Sistemas internos para las áreas administrativa, de facturación y de atención al cliente: desarrollo, puesta en producción, resolución de incidencias y capacitación a usuarios.
 
-### 🗄️ Bases de Datos
+## Tecnologías
 
-![SQL Server](https://img.shields.io/badge/SQLServer-CC2927?style=flat-square\&logo=microsoftsqlserver\&logoColor=white)
-![Firebird](https://img.shields.io/badge/Firebird-EF2D5E?style=flat-square)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square\&logo=mongodb\&logoColor=white)
+**Frontend**<br>
+![React](https://img.shields.io/badge/React-17492a?style=flat-square&logo=react&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-17492a?style=flat-square&logo=react&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-17492a?style=flat-square&logo=redux&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-17492a?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-17492a?style=flat-square&logo=javascript&logoColor=white)
 
-### ⚙️ Herramientas
+**Backend**<br>
+![Node.js](https://img.shields.io/badge/Node.js-17492a?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-17492a?style=flat-square&logo=express&logoColor=white)
+![.NET](https://img.shields.io/badge/C%23_.NET-17492a?style=flat-square&logo=dotnet&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot_(básico)-17492a?style=flat-square&logo=springboot&logoColor=white)
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square\&logo=postman\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)
+**Bases de datos**<br>
+![Firebird](https://img.shields.io/badge/Firebird-17492a?style=flat-square)
+![MySQL](https://img.shields.io/badge/MySQL-17492a?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17492a?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB_(básico)-17492a?style=flat-square&logo=mongodb&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server_(básico)-17492a?style=flat-square)
 
----
-
-## 📊 Estadísticas GitHub
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=CamiloCT3105&show_icons=true&theme=dark&hide_border=true&include_all_commits=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CamiloCT3105&layout=compact&theme=dark&hide_border=true"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=CamiloCT3105&theme=dark&hide_border=true"/>
-
-</div>
-
----
-
-## 💻 Proyectos Destacados
-
-| 🚑 Sistema Clínico          | 🏢 API Franquicias       | 🏥 Registro Hospitales |
-| --------------------------- | ------------------------ | ---------------------- |
-| Gestión completa de clínica | API REST con Spring Boot | App escritorio en C#   |
-| Node.js + Firebird          | Java + Spring Boot       | WinForms + SQL Server  |
-| Optimización de consultas   | Arquitectura limpia      | CRUD completo          |
-
----
-
-## 🚀 Actualmente enfocado en
-
-* Mejorar habilidades en **.NET (MVC & Clean Architecture)**
-* Optimización avanzada de bases de datos
-* Escalabilidad y rendimiento en APIs
-
----
-
-## 📫 Contacto
-
-📧 **Email:** [canastorocamilo14@gmail.com](mailto:canastorocamilo14@gmail.com)
-📍 **Ubicación:** Medellín, Colombia
-
----
-
-## ⚡ Frase
-
-<div align="center">
-  <em>"El buen código no solo funciona, también se entiende, escala y perdura."</em>
-</div>
-
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=CamiloCT3105&color=blueviolet&style=flat-square">
-  <br>
-  <strong>🚀 Construyendo soluciones reales, no solo código</strong>
-</div>
+**Herramientas**<br>
+![Git](https://img.shields.io/badge/Git-17492a?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-17492a?style=flat-square&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker_(básico)-17492a?style=flat-square&logo=docker&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-17492a?style=flat-square&logo=postman&logoColor=white)
