@@ -56,7 +56,7 @@ Plataforma web que centraliza la operación diaria de una clínica. Fui el desar
 ## Experiencia
 
 **Desarrollador de Software Junior** · Logistic Negotium S.A.S. / Clasis Salus S.A.S.<br>
-Septiembre 2023 – junio 2025
+Enero 2023 – junio 2025, incluidas las prácticas (enero a agosto de 2023)
 
 Sistemas internos para las áreas administrativa, de facturación y de atención al cliente: desarrollo, puesta en producción, resolución de incidencias y capacitación a usuarios.
 
